@@ -58,11 +58,10 @@ Intercambios en 🇨🇴 Universidad de Manizales y 🇵🇪 UNMSM · Formación
 
 ---
 
-## Stats
+## Lenguajes más usados
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Afkaqui&show_icons=true&hide_border=true&title_color=2563eb&icon_color=2563eb&text_color=334155&bg_color=ffffff&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afkaqui&layout=compact&hide_border=true&title_color=2563eb&text_color=334155&bg_color=ffffff&langs_count=6" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afkaqui&layout=compact&hide_border=true&title_color=2563eb&text_color=334155&bg_color=ffffff&langs_count=6" />
 </div>
 
 ---
