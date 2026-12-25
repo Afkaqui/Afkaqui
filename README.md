@@ -43,12 +43,25 @@ Bachiller en Ingeniería de Sistemas (Quinto Superior, UNHEVAL), con intercambio
 <img src="assets/lucy.svg" width="100%" alt="Ilustración: un teléfono delimita una lesión de piel en la pantalla" />
 <h3>Lucy</h3>
 <p>IA que analiza fotos de la piel para apoyar la detección temprana del cáncer.</p>
-<p><b>Ganador de Incuval Ventures 2024.</b></p>
+<p><b>1.er puesto en Lanza tu Startup 2024 (Incuval Ventures).</b></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/aquavision.svg" width="100%" alt="Ilustración: una boya con sensores mide el agua de un estanque de tilapias" />
+<h3>AquaVision</h3>
+<p>Mide el agua de estanques de tilapia en tiempo real y activa el control automático.</p>
+<p><b>Ganador UNHEVAL 2G 2022</b> y 2.° puesto en el Concurso de Invenciones 2024. Modelo de utilidad en trámite ante INDECOPI.</p>
+</td>
+<td width="50%" valign="top">
+<h3>Más proyectos</h3>
+<p><b>xRAI</b>: borra los datos del paciente de radiografías panorámicas. 1.er puesto en el VII Concurso de Innovación UNHEVAL 2025.</p>
+<p><b><a href="https://github.com/Afkaqui/odonto2026_app">Pulsera para odontopediatría</a></b>: app en Flutter que lee por Bluetooth la ansiedad de niños en consulta.</p>
+<p><b><a href="https://github.com/Afkaqui/abejas_app">BeeAgro</a></b>: descarga lecturas de colmenas sin internet.</p>
+<p><b>Mishisimi</b>: tesis de aprendizaje automático para el bienestar estudiantil, ganadora del concurso de tesis UNHEVAL 2026.</p>
 </td>
 </tr>
 </table>
-
-También: [app de la pulsera para odontopediatría](https://github.com/Afkaqui/odonto2026_app) (Flutter y Bluetooth) y [BeeAgro](https://github.com/Afkaqui/abejas_app), que descarga lecturas de colmenas sin internet.
 
 ## Con qué trabajo
 
@@ -75,9 +88,9 @@ Además: Power BI, Excel avanzado, Cisco Ethical Hacker, Scrum, PMBOK y formulac
 | Año | Reconocimiento |
 |---|---|
 | 2026 | Top 500 de Premios Verdes, con CIB Pucallpa · Finalista del II Hackathon de Química Verde |
-| 2025 | 1.er puesto en el VII Concurso de Innovación UNHEVAL, con xRAI · 2.° puesto en el Concurso de Invenciones UNHEVAL, con LazarIA |
+| 2025 | 1.er puesto en el VII Concurso de Innovación UNHEVAL, con xRAI · Finalista del Reto de Innovación del Instituto Nacional de Salud · Ponente en su XVIII Congreso Científico Internacional |
 | 2024 | 1.er puesto en el Hackathon InspiraTEC · Ganador del Hackathon Edutech Solagri |
-| 2023 | Ganador del Hackathon Nodo Norte (KOICA e INHA) · Delegación peruana en la Alianza del Pacífico |
+| 2023 | Fondo de semilleros UNHEVAL para IA en cáncer de piel, como estudiante coordinador · Ganador del Hackathon Nodo Norte (KOICA e INHA) · Delegación peruana en la Alianza del Pacífico |
 
 ## Actividad
 
