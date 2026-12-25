@@ -1,43 +1,95 @@
-# Angel Kaqui
+<div align="center">
 
-**Software, datos e inteligencia artificial para el agro, la salud y la inclusión.**
+<img src="assets/cabecera.svg" width="100%" alt="Angel Kaqui. Software, datos e inteligencia artificial para el agro, la salud y la inclusión." />
 
-Bachiller en Ingeniería de Sistemas (Quinto Superior, UNHEVAL), con intercambios en la Universidad de Manizales, Colombia, y en la UNMSM. Trabajo en innovación y transferencia tecnológica en Lima, Perú, y desarrollo startups de base tecnológica.
+<br /><br />
 
-[Portafolio](https://afkaqui.vercel.app) · [LinkedIn](https://www.linkedin.com/in/afkaqui/) · [afkaqui@gmail.com](mailto:afkaqui@gmail.com)
+<a href="https://afkaqui.vercel.app"><img src="https://img.shields.io/badge/Portafolio-e09a63?style=for-the-badge&logo=vercel&logoColor=0e1b2e" alt="Portafolio" /></a>
+<a href="https://www.linkedin.com/in/afkaqui/"><img src="https://img.shields.io/badge/LinkedIn-2b4a6b?style=for-the-badge" alt="LinkedIn" /></a>
+
+</div>
+
+## Sobre mí
+
+Bachiller en Ingeniería de Sistemas (Quinto Superior, UNHEVAL), con intercambios en la Universidad de Manizales, Colombia, y en la UNMSM. Trabajo en innovación y transferencia tecnológica en Lima, y desarrollo startups de base tecnológica que resuelven problemas concretos del Perú.
 
 ## Proyectos
 
-| Proyecto | Qué resuelve | Tecnología | Resultado |
-|---|---|---|---|
-| **EYWA** · [web](https://eywa-hazel.vercel.app) · [código](https://github.com/Afkaqui/eywa_frontend) | Diagnóstico y gestión de sostenibilidad para organizaciones; EYWA Agro lleva la trazabilidad al campo | Next.js, Hono, PostgreSQL | EYWA Agro: ganador de InnovaSuyu Cusco 2026 (ProInnóvate), 1 de 10 entre 147 postulantes |
-| **KotoshTech** · [web](https://sistema-kotosh.com) · [código](https://github.com/Afkaqui/kotosh_backend) | Seguimiento y control de peso del ganado con visión por computadora e IoT | NestJS, FastAPI, YOLOv8, ESP32 | Fondo Semilleros, Proyectos Especiales UNHEVAL 2025 |
-| **Pulsera para odontopediatría** · [código](https://github.com/Afkaqui/odonto2026_app) | Monitorea la ansiedad de niños durante la atención dental, incluso sin conexión | Flutter, BLE, ESP32, Node.js | Fondo Semilleros UNHEVAL 2025 |
-| **BeeAgro** · [código](https://github.com/Afkaqui/abejas_app) | Descarga por Bluetooth las lecturas de colmenas sin acceso a internet | Flutter, BLE | |
-| **LazarIA** | Chaleco inteligente para personas con discapacidad visual | Flutter, NestJS, IoT | 1.er puesto nacional, Gestión Inclusiva 2025 (CONADIS), categoría Transporte |
-| **Lucy** | Apoyo a la detección temprana del cáncer de piel a partir de imágenes | Python, FastAPI, React | Ganador de Incuval Ventures 2024 |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://eywa-hazel.vercel.app"><img src="assets/eywa.svg" width="100%" alt="Ilustración: un camión recorre el valle y un saco lleva un QR con su recorrido" /></a>
+<h3>EYWA Agro</h3>
+<p>Trazabilidad digital para cadenas agropecuarias de Cusco: del lote al saco.</p>
+<p><b>Ganador de InnovaSuyu Cusco 2026 (ProInnóvate)</b>, 1 de 10 entre 147 postulantes.</p>
+<p><a href="https://eywa-hazel.vercel.app">Ver la web</a> · <a href="https://github.com/Afkaqui/eywa_frontend">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://sistema-kotosh.com"><img src="assets/kotosh.svg" width="100%" alt="Foto del ganado en el Centro de Producción Kotosh, con un marco de seguimiento en cada animal" /></a>
+<h3>KotoshTech</h3>
+<p>Visión por computadora e IoT para seguir y pesar el ganado en Huánuco.</p>
+<p><b>Fondo Semilleros, Proyectos Especiales UNHEVAL 2025.</b></p>
+<p><a href="https://sistema-kotosh.com">Ver la web</a> · <a href="https://github.com/Afkaqui/kotosh_backend">Código</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/lazaria.svg" width="100%" alt="Foto del prototipo del chaleco inteligente, con una Raspberry Pi y dos módulos en los hombros" />
+<h3>LazarIA</h3>
+<p>Chaleco inteligente que avisa de los obstáculos a personas con discapacidad visual.</p>
+<p><b>1.er puesto nacional en Gestión Inclusiva 2025 (CONADIS)</b>, categoría Transporte.</p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/lucy.svg" width="100%" alt="Ilustración: un teléfono delimita una lesión de piel en la pantalla" />
+<h3>Lucy</h3>
+<p>IA que analiza fotos de la piel para apoyar la detección temprana del cáncer.</p>
+<p><b>Ganador de Incuval Ventures 2024.</b></p>
+</td>
+</tr>
+</table>
 
-## Otros reconocimientos
-
-- **2026:** Top 500 de Premios Verdes, con CIB Pucallpa. Finalista del II Hackathon de Química Verde.
-- **2025:** 1.er puesto en el VII Concurso de Innovación UNHEVAL, con xRAI. 2.° puesto en el Concurso de Invenciones UNHEVAL, con LazarIA.
-- **2024:** 1.er puesto en el Hackathon InspiraTEC. Ganador del Hackathon Edutech Solagri.
-- **2023:** Ganador del Hackathon Nodo Norte (KOICA e INHA). Delegación peruana en el Encuentro de Jóvenes de la Alianza del Pacífico.
+También: [app de la pulsera para odontopediatría](https://github.com/Afkaqui/odonto2026_app) (Flutter y Bluetooth) y [BeeAgro](https://github.com/Afkaqui/abejas_app), que descarga lecturas de colmenas sin internet.
 
 ## Con qué trabajo
 
-- **Datos e IA:** Python, pandas, SQL, Power BI, scikit-learn, YOLOv8
-- **Web y móvil:** TypeScript, React, Next.js, Flutter
-- **Backend:** NestJS, Node.js, FastAPI, PostgreSQL
-- **Infraestructura y seguridad:** Docker, Nginx, CI/CD, Cisco Ethical Hacker
-- **Hardware:** ESP32, Arduino, Raspberry Pi
-- **Gestión:** formulación de proyectos, Scrum, Kanban, PMBOK
+<div align="center">
 
-<details>
-<summary><b>In English</b></summary>
+**Datos e IA**
 
-<br>
+<img src="https://skillicons.dev/icons?i=python,sklearn,opencv,postgres,mysql&theme=dark" alt="Python, scikit-learn, OpenCV, PostgreSQL y MySQL" />
 
-Software, data and AI for agriculture, health and inclusion. B.S. in Systems Engineering (top 20% of class), based in Lima, Peru. I work in innovation and technology transfer, and I build technology startups. I wrote the project behind EYWA Agro, one of 10 funded among 147 applicants at InnovaSuyu Cusco 2026 (ProInnóvate).
+**Web y móvil**
 
-</details>
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,flutter&theme=dark" alt="TypeScript, React, Next.js, Tailwind CSS y Flutter" />
+
+**Backend, infraestructura y hardware**
+
+<img src="https://skillicons.dev/icons?i=nestjs,nodejs,fastapi,docker,nginx,arduino,raspberrypi&theme=dark" alt="NestJS, Node.js, FastAPI, Docker, Nginx, Arduino y Raspberry Pi" />
+
+</div>
+
+Además: Power BI, Excel avanzado, Cisco Ethical Hacker, Scrum, PMBOK y formulación de proyectos.
+
+## Otros reconocimientos
+
+| Año | Reconocimiento |
+|---|---|
+| 2026 | Top 500 de Premios Verdes, con CIB Pucallpa · Finalista del II Hackathon de Química Verde |
+| 2025 | 1.er puesto en el VII Concurso de Innovación UNHEVAL, con xRAI · 2.° puesto en el Concurso de Invenciones UNHEVAL, con LazarIA |
+| 2024 | 1.er puesto en el Hackathon InspiraTEC · Ganador del Hackathon Edutech Solagri |
+| 2023 | Ganador del Hackathon Nodo Norte (KOICA e INHA) · Delegación peruana en la Alianza del Pacífico |
+
+## Actividad
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=Afkaqui&locale=es&hide_border=true&border_radius=12&background=0e1b2e&stroke=2b4a6b&ring=e09a63&fire=e09a63&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=e09a63&sideLabels=dbe8f2&dates=9fb3c6" width="70%" alt="Racha de contribuciones" />
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Afkaqui/Afkaqui/output/serpiente-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Afkaqui/Afkaqui/output/serpiente.svg" width="100%" alt="Serpiente que recorre el gráfico de contribuciones" />
+</picture>
+
+</div>
